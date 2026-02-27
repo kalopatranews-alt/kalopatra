@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Panel | Kalo Patra</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .admin-container { max-width: 600px; margin: 50px auto; background: white; padding: 30px; border-radius: 8px; }
+        input, textarea { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; }
+    </style>
+</head>
+<body>
+    <div class="admin-container">
+        <h2>Naya Samachar Thapnuhos</h2>
+        <form id="news-form">
+            <input type="text" id="title" placeholder="News Title (Shirshak)" required>
+            <input type="text" id="image-url" placeholder="Image URL (Link)" required>
+            <textarea id="content" rows="5" placeholder="News Content (Bibaran)" required></textarea>
+            <button type="submit" class="btn">Publish News</button>
+        </form>
+        <br>
+        <a href="index.html">← Back to Website</a>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>
